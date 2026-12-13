@@ -1,0 +1,10 @@
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.5.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.5.apk",
+  "changelog": "新增软件内更新、DLNA投屏、离线下载",
+  "forceUpdate": false,
+  "sha256": "f3bc69b68e8de78e794011ff2cfaf809342fb5ef32706609f3abef4e23188584",
+  "sizeBytes": 15158095
+}
