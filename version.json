@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.5.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.5.apk",
-  "changelog": "新增软件内更新、DLNA投屏、离线下载",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.6.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.6.apk",
+  "changelog": "电视节目单、换台加速、频道搜索、常看置顶、新Logo：仔仔动画头像",
   "forceUpdate": false,
-  "sha256": "f3bc69b68e8de78e794011ff2cfaf809342fb5ef32706609f3abef4e23188584",
-  "sizeBytes": 15158095
+  "sha256": "aa8212fde29143a506be691ec63133ec30d765a8c6b48cb21b275740b8368b29",
+  "sizeBytes": 15922619
 }
