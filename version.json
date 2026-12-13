@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.9.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.9.apk",
-  "changelog": "更名仔仔影视、新Logo、电视全屏不断流、发现页、服务器写死、精简设置",
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.0.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.0.apk",
+  "changelog": "加载加速、多线程缓存、追剧更新提醒、继续观看、睡眠定时、片单分类、搜索热词、导航修复",
   "forceUpdate": false,
-  "sha256": "61b6b1fa207797d5741668051b3043911c7f0d83bc9c56c30043df995df740cd",
-  "sizeBytes": 16185995
+  "sha256": "e6fa234e4203e17853fc18fc76516cd519efa1f95f117c808cb2eb51f4ab74b8",
+  "sizeBytes": 17562508
 }
