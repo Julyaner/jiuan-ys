@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.8.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.8.apk",
-  "changelog": "修复电视直播全屏与投屏连接",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.9.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.9.apk",
+  "changelog": "更名仔仔影视、新Logo、电视全屏不断流、发现页、服务器写死、精简设置",
   "forceUpdate": false,
-  "sha256": "7f808c94fd7b7756f3d50c887b67023708f8228c4c3941620b7b19b807280e5b",
-  "sizeBytes": 15939007
+  "sha256": "61b6b1fa207797d5741668051b3043911c7f0d83bc9c56c30043df995df740cd",
+  "sizeBytes": 16185995
 }
