@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.0.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.0.apk",
-  "changelog": "加载加速、多线程缓存、追剧更新提醒、继续观看、睡眠定时、片单分类、搜索热词、导航修复",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.1.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.1.apk",
+  "changelog": "修复软件内更新安装、开启使用统计",
   "forceUpdate": false,
-  "sha256": "e6fa234e4203e17853fc18fc76516cd519efa1f95f117c808cb2eb51f4ab74b8",
-  "sizeBytes": 17562508
+  "sha256": "4388c073d46bb097b1da8caca4cfb3310b1c0aa648d53446ec5cd872b5105347",
+  "sizeBytes": 17562496
 }
