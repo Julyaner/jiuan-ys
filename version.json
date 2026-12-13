@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.7.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.7.apk",
-  "changelog": "电视大修：精选直播源、全屏修复、播放加速",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.8.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-1.8.apk",
+  "changelog": "修复电视直播全屏与投屏连接",
   "forceUpdate": false,
-  "sha256": "8c330a9e57d98efcfb6f9b9f31516688ba9bbb7ca9d78775bd13cc79634c811a",
-  "sizeBytes": 15939003
+  "sha256": "7f808c94fd7b7756f3d50c887b67023708f8228c4c3941620b7b19b807280e5b",
+  "sizeBytes": 15939007
 }
