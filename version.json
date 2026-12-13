@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.1.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.1.apk",
-  "changelog": "修复软件内更新安装、开启使用统计",
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.2.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.2.apk",
+  "changelog": "下一集提前缓冲、大缓冲、换线保位置、线路自动测速",
   "forceUpdate": false,
-  "sha256": "4388c073d46bb097b1da8caca4cfb3310b1c0aa648d53446ec5cd872b5105347",
-  "sizeBytes": 17562496
+  "sha256": "4781e8ae74274b156d7028b68acbd1aa448de2f2f4d5cb56789fc1052a1d1d73",
+  "sizeBytes": 17595264
 }
