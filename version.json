@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.3.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.3.apk",
-  "changelog": "观影报告、长按倍速、锁屏防误触、界面配色、更新安装修复",
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.4.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.4.apk",
+  "changelog": "修复线路测速",
   "forceUpdate": false,
-  "sha256": "c5eed2924cf026bc2104a2a0872035476a08b539311718c08f66ec8aca385ca0",
+  "sha256": "304f14568d6b9a3a935be37311a52cbf8886cc149d874f075e200af5e49b9e59",
   "sizeBytes": 17644416
 }
