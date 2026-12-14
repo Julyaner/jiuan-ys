@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.7.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.7.apk",
-  "changelog": "AI模型优化、修复离线下载",
+  "versionCode": 19,
+  "versionName": "2.8",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.8.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.8.apk",
+  "changelog": "修复节目单闪退、全面稳定性审计",
   "forceUpdate": false,
-  "sha256": "4641c6f55bcd9252bc1d00f137f2cefb958957d9c0b5999e180f9cfdcc262df0",
-  "sizeBytes": 17759252
+  "sha256": "d70c5abdbbe9a6a9662956dd9338773c16580068a2f481edb71096f3fd599960",
+  "sizeBytes": 17775636
 }
