@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.9.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.9.apk",
-  "changelog": "修复点击线路闪退",
+  "versionCode": 21,
+  "versionName": "3.0",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.0.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.0.apk",
+  "changelog": "3.0 深度自测与稳定性提升",
   "forceUpdate": false,
-  "sha256": "47acd4e0e629211fc76697d9a7a4ee8edb1410c41562624d15164f84bd433e65",
-  "sizeBytes": 17775636
+  "sha256": "7d088edc7050f952a978071e7f9290dfda92af87ebc4b2f34635ebae90611d3c",
+  "sizeBytes": 17792024
 }
