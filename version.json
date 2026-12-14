@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.8.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.8.apk",
-  "changelog": "修复节目单闪退、全面稳定性审计",
+  "versionCode": 20,
+  "versionName": "2.9",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.9.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.9.apk",
+  "changelog": "修复点击线路闪退",
   "forceUpdate": false,
-  "sha256": "d70c5abdbbe9a6a9662956dd9338773c16580068a2f481edb71096f3fd599960",
+  "sha256": "47acd4e0e629211fc76697d9a7a4ee8edb1410c41562624d15164f84bd433e65",
   "sizeBytes": 17775636
 }
