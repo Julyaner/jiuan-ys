@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.5.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.5.apk",
-  "changelog": "稳定性修复",
+  "versionCode": 17,
+  "versionName": "2.6",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.6.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.6.apk",
+  "changelog": "语音搜索、AI推荐与智能搜索",
   "forceUpdate": false,
-  "sha256": "d1a236928fa01e9cac2f680aa268279213d4ebb827b5fc9fa62cd6bfdfeb16c2",
-  "sizeBytes": 17709952
+  "sha256": "184bb79a06db7ebe3aa330320c12559fc797fc80eb4efa2bcebe9ee077cfb6e7",
+  "sizeBytes": 17759252
 }
