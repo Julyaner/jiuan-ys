@@ -1,10 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.0.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.0.apk",
-  "changelog": "3.0 深度自测与稳定性提升",
+  "versionCode": 22,
+  "versionName": "3.1",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.1.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.1.apk",
+  "changelog": "播放流畅度优化",
   "forceUpdate": false,
-  "sha256": "7d088edc7050f952a978071e7f9290dfda92af87ebc4b2f34635ebae90611d3c",
-  "sizeBytes": 17792024
+  "sha256": "c680f52f3d744aea682cb9e06211a14904701e26eed9373b1f875b8a28545fd1",
+  "sizeBytes": 17808408
 }
