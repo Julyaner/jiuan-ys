@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.6.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.6.apk",
-  "changelog": "语音搜索、AI推荐与智能搜索",
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.7.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-2.7.apk",
+  "changelog": "AI模型优化、修复离线下载",
   "forceUpdate": false,
-  "sha256": "184bb79a06db7ebe3aa330320c12559fc797fc80eb4efa2bcebe9ee077cfb6e7",
+  "sha256": "4641c6f55bcd9252bc1d00f137f2cefb958957d9c0b5999e180f9cfdcc262df0",
   "sizeBytes": 17759252
 }
