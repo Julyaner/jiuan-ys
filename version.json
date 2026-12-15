@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.2.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.2.apk",
-  "changelog": "AI对话找片：多源实测最快源",
+  "versionCode": 24,
+  "versionName": "3.3",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.3.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.3.apk",
+  "changelog": "AI对话不丢失、界面优化",
   "forceUpdate": false,
-  "sha256": "fcd16f30eb941371bd821d4f52e7d569d251a004ac9bb283e03dfaa984fc2f4e",
-  "sizeBytes": 17857560
+  "sha256": "651ebf9daeed47c40dd441b778d7c38a1bc649175385d1ade3a246a147aa616d",
+  "sizeBytes": 17857556
 }
