@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.4.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.4.apk",
-  "changelog": "节目预约、小组件、儿童模式、数字选台、AI口味记忆",
+  "versionCode": 26,
+  "versionName": "3.5",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.5.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.5.apk",
+  "changelog": "服务器繁忙自动重试",
   "forceUpdate": false,
-  "sha256": "d05c8a33a3536da3569e9561819a5b68ca29d8678a387f8e50428f51380c9b72",
+  "sha256": "d83148098d151047ec95744f9276de1ab2e5feb45b5f059d683ac1b44a79e965",
   "sizeBytes": 17910500
 }
