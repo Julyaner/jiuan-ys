@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.5.apk",
-  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.5.apk",
-  "changelog": "服务器繁忙自动重试",
+  "versionCode": 27,
+  "versionName": "3.6",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.6.apk",
+  "apkUrlMirror": "https://raw.githubusercontent.com/Julyaner/jiuan-ys/main/jiuan-3.6.apk",
+  "changelog": "遥控焦点、后台播放、播放流畅优化",
   "forceUpdate": false,
-  "sha256": "d83148098d151047ec95744f9276de1ab2e5feb45b5f059d683ac1b44a79e965",
-  "sizeBytes": 17910500
+  "sha256": "b9e7e8d27b04602110e99dcceab0868090e24bcd0d4f752b6d0a2409faf2124a",
+  "sizeBytes": 18426435
 }
